@@ -1,0 +1,15 @@
+/*router & switching initial configuration*/
+*user mode & privilage mode *
+router >
+router > ?
+router > enable
+*ketika tanda '>' ini pada user mode*
+router # 
+router # ?
+router # disable
+*ketika tanda '#' ini adalah pada posisi privilage mode *
+router> 
+router> enable 
+router# conf t 
+router (config)# ?
+ketika muncul 'router(config)#' ini pada posisi global config mode. dari global config mode,jika ingin kembali ke privilage mode, kita tinggal menekan 'ctrl+z' atau end.
